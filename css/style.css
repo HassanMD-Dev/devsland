@@ -1,0 +1,513 @@
+/*Default Style are here*/
+*{
+	margin: 0;
+	padding: 0;
+}
+
+body{
+	font-family: calibri, sans-serif;
+	text-rendering: optimizeLegibility !important;
+	-webkit-font-smooting: antialiased !important;
+}
+
+li{
+	list-style: none;
+	display: inline-block;
+}
+
+a{
+	text-decoration: none;
+	transition: all 500ms ease-in-out;
+}
+a:hover,
+a:active{
+    text-decoration: none;
+}
+h1,h2,h4{
+	font-family: serif,arial;
+	text-transform: uppercase;
+	font-weight: 700;
+}
+
+p{
+
+	font-size: 15px;
+	line-height: 21px;
+}
+
+.btn{
+
+	transition: all 300ms ease-in-out;
+	font-weight:  500 !important;
+	text-transform: uppercase;
+}
+
+.btn:hover{
+	background-color: #ededed !important;
+	color: #3c3c3c !important;
+	border: 1px solid #fff !important;
+}
+
+     /*Default style are end*/
+
+	 /*Navgation styling*/
+
+.navbar{
+	background-color: #222220 !important;
+	text-transform: uppercase;
+	font-weight: 300;
+	margin-bottom: -2px;
+	border-bottom: 2px solid #222220;
+}	 
+.navbar a:hover{
+   border-bottom: 2px solid #d34747;
+}
+@media(max-width: 768px){
+	.navbar a:hover{
+		border-bottom:none;
+	}
+}
+/*login box css style here*/
+
+#login-dp{
+	min-width: 250px;
+	padding: 14px 14px 0;
+	overflow: hidden;
+	background-color: rgba(255 , 255 , 255 , 0.8 );
+
+}
+b{
+	font-weight: 400;
+}
+#login-dp .help-block{
+	font-size: 12px;
+}
+#login-dp .bottom{
+	background-color: rgba(255 , 255 , 255 , 0.9 );
+	border-top: 1px solid #ddd;
+	padding: 14px;
+	clear: both;
+}
+#login-dp .social-button{
+	margin: 12px 0;
+}
+#login-dp .social-button a{
+width: 49%;
+}
+#login-dp .form-group{
+	margin-bottom: 10px;
+}
+.btn-fb{
+	color: #fff;
+	background-color: #1877F2;
+}
+.btn-fb:hover{
+	background-color: #1877F2;
+}
+.btn-tw{
+	color: #fff;
+	background-color: #000000;
+}
+.btn-tw:hover{
+	background-color: #000000;
+}
+.signup-btn{
+	background-color: #d34747;
+	border: 0;
+	border-radius: 0;
+	height: 2.5em;
+}
+.social-button i{
+	margin-right: 8px;
+}
+ @media(max-width: 768px){
+	#login-dp{
+		background-color: inherit;
+		color: #fff;
+	}
+	#login-dp .bottom{
+		background-color:initial;
+		border-top: 0 none ;
+	}
+ } 
+ /* Header Section of CSS */
+ .header {
+	background-image: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)), url(../image/blur.jpg);
+	background-size: cover;
+	background-position: center;
+	height: 100vh;
+ }
+ .header h1{
+	color: #fff;
+	text-align: center;
+	font-size: 70px;
+	margin-top: 200px;
+	font-family: Roboto, sans-serif;
+ }
+ .header h3{
+	color: #fff;
+	text-align: center;
+ }
+ .header span{
+	font-size: 20px;
+	position: relative;
+	top: -10px;
+ }
+ @media(max-width: 768px){
+	.header h1{
+		font-size: 50px;
+		margin-top: 260px;
+	}
+	.header h3{
+		font-size: 15px;
+	}
+ }
+ .flex-container {
+	display: flex  !important;
+	border: 1px solid transparent !important;
+	height: 100px;
+	justify-content: center;
+ }
+ .btn-grp{
+	text-align: center;
+	justify-content: center;
+	align-self: center;
+ }
+ .flex-1{
+	margin-left: 5px;
+	border: 0;
+	background-color: #d34747;
+}
+.flex-2{
+	margin-left: 5px;
+	border: 0;
+	background-color: #36a73a;
+}
+/* Servics css strat here */
+   
+     .services{
+		padding: 80px;
+		text-align: center;
+	 }
+	 .services h1, .services h4{
+		color: #4c4c4c;
+		padding-top: 10px 0 0 20px;
+	 }
+	 .services h4{
+		margin-top: 20px;
+	 }
+	 .services p{
+		color: #737373;
+		padding-bottom: 30px;
+		font-size: 15px;
+	 }
+	 .services i {
+		color: #fff;
+		height: 50px;
+		width: 50px;
+		padding:18px 15px;
+		background-color: red;
+		border-radius: 50%;
+	 }
+	 .services {
+		margin-top: 30px;
+	 }
+	 .services p{
+		margin-top: 20px;
+	 }
+	 @media(max-width: 768px){
+		.services{
+			padding: 50px;
+			margin-top: 50px;
+		}
+	 }
+
+	 /* sales css style start here */
+
+	 .sales{
+		padding: 150px 50px 60px 80px;
+		color: #fff;
+		min-height: 600px;
+		background-color: #000000;
+		margin-top: 150px;
+	 }
+
+	 
+	 .sales #left-side{
+		height: 150px;
+		width: 300px;
+		min-height: 300px;
+		display: inline-block;
+		margin-top: 25px;
+		margin-right: 25px;
+	 }
+	
+	 .sales #right-side{ 
+        margin-bottom: 50px;
+	 }
+	 .sales #right-side h1{
+        font-family: 'Montserrat', sans-serif;
+		font-size: 30px;
+	 }
+	 .sales #right-side p{
+		font-size: 18px;
+		text-align: justify;
+		line-height: 30px;
+		margin-top: 20px;
+	 }
+	 @media(max-width: 768px){
+		.sales{
+			padding: 30px;
+			min-height: 500px;
+			margin-top: -10px;
+		}
+		.sales #right-side h1 {
+			font-size: 20px;
+		}
+	
+
+		
+			
+			
+			
+		
+	 }
+
+	 /* Pricing css section start here */
+
+	 .pricing{
+		padding: 50px 80px;
+		text-align: center;
+		background-color: yellowgreen;
+	 }
+	 .pricing h2, .pricing p{
+		color: #fff;
+	 }
+	 .pricing p{
+		padding-bottom: 40px;
+		padding-top: 20;
+	 }
+	 .pricing .packages{
+		padding: 30px;
+		border: 1px solid #ccc;
+		border-radius: 5px;
+		background-color: #fff;
+		margin-top: 30px;
+	 }
+	 .packages li{
+		padding: 5px;
+		display: block;
+		
+	 }
+	 
+	 .packages h4,
+	 .packages h1,
+	 .packages b{
+		color: #4c4c4c;
+	
+	 }
+	  .packages p,
+	  .packages li{
+		color: #737373;
+	  }
+
+	  .packages button{
+		margin-top: 10px;
+	}
+
+	@media(max-width: 545px){
+		.pricing{
+			padding: 50px 0px;
+		}
+		.packages{
+			width: 90%;
+			margin-left: auto;
+			margin-right: auto;
+		}
+	
+	}
+	/* mission section start here */
+     .mission{
+		padding: 80px;
+		min-height: 600px;
+		padding-top: 120px;
+	 }
+	 .mission #left-side{
+       
+		margin-bottom: 50px;
+
+	 }
+
+	 #left-side h1 {
+		font-family: 'Montserrat', sans-serif;
+		font-size: 30px;
+	 }
+	 #left-side p{
+		margin-top: 20px;
+		font-size: 18px;
+		text-align: justify;
+		line-height: 25px;
+	 }
+
+   .mission #right-side img{
+	width: 100%;
+	min-height: 400px;
+	margin-left: 100px;
+   }
+   @media(max-width: 834px){
+	.mission{
+		padding: 80px;
+		min-height: 600px;
+		padding-left: 20px;
+		margin-top: 20px;
+		padding-right: 20px;
+	}
+	.mission #right-side img{
+		margin-top:60px;
+		height: 100%;
+		width: 100%;
+		margin-left: auto;
+		margin-right: auto;
+	}
+	.mission #left-side h1{
+            font-size: 17px;
+	}
+   }
+   /* Mission section ends here */
+
+   /* Client section start here */
+
+   .client{
+	padding: 50px 0px 80px;
+	background-color: #d34747;
+	text-align: center;
+	color: #fff;
+   }
+   .client h2{
+	color: #fff;
+   }
+   .client p{
+	padding-bottom: 40px;
+   }
+   .client li img {
+	width: 200px;
+	cursor: pointer;
+	margin: 40px 0px;
+}
+
+@media(max-width: 768px){
+	client p{
+		margin-left: 20px;
+		margin-right: 20px;
+	}
+}
+
+/* team section start here */
+
+.team{
+	padding: 50px 0px 80px;
+	text-align: center;
+}
+.team b,h2,h4{
+	color: #4c4c4c;
+	margin: 20px 0px 20px;
+}
+.team b{
+	font-weight: 600;
+}
+.team p{
+	color: #737373;
+}
+.team img{
+	height: 200px;
+	width: 200px;
+	margin-top: 80px;
+}
+
+.team i{
+	height: 30px;
+	width: 30px;
+	padding: 5px;
+	font-size: 17px;
+	border-radius: 50%;
+	background-color: yellowgreen;
+	color: #fff;
+}
+.team i:hover{
+	background-color: #5eb8d3;
+}
+
+/* contact section */
+
+.contact{
+	padding: 50px 0px 80px;
+	text-align: center;
+	background-color: #bf5353;
+}
+.contact p{
+	padding-bottom: 70px;
+	color: #fff;
+	margin: 20px 0px 20px;
+}
+.contact .input-group{
+	margin-bottom: 25px;
+}
+.contact .form-control{
+	border-radius: 0 !important;
+}
+.contact span{
+	border-radius: 0 !important;
+}
+.contact .btn{
+	margin-top: -12px;
+	border-radius: 0;
+	width: 100%;
+	font-size: 15px;
+	background-color: #f08080;
+}
+.contact .btn:hover{
+	background-color: #a85959 !important;
+	color: #fff !important;
+}
+
+/* footer section start here */
+.footer{
+	padding: 30px;
+	color: #cccccc;
+	background-color: #222222;
+}
+.footer .social{
+	font-size: 20px;
+	height: 30px;
+	width: 30px;
+	text-align: center;
+	padding: 2px;
+	margin-bottom: 15px;
+	margin-right: 5px;
+	color: #eee;
+}
+.social:hover{
+	color: #cccccc;
+}
+.footer input{
+	height: 40px;
+	width: 180px;
+	border-radius: 5px;
+	padding: 5px;
+	background-color: #cccccc;
+}
+.footer .btn{
+	padding: 10px 5px 10px;
+	margin: -3px 0 0 5px;
+}
+@media(max-width: 768px){
+	.footer .btn{
+		margin: -2px 0 0 5px;
+	}
+}
+
+@media(max-width: 340px){
+	.footer .btn{
+		margin: 5px 10px 10px 5px;
+	}
+}
